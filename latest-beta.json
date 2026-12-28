@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "updatedAt": "2026-11-02T21:46:18.000Z",
-  "suiteVersion": "0.2.0-beta.30",
+  "updatedAt": "2026-12-28T20:21:30.000Z",
+  "suiteVersion": "0.2.0-beta.31",
   "manifest": {
-    "fileName": "rp-bot-suite-manifest-0.2.0-beta.30.json",
-    "url": "https://github.com/oHminod/rp-bot-downloads/releases/download/v0.2.0-beta.30/rp-bot-suite-manifest-0.2.0-beta.30.json",
+    "fileName": "rp-bot-suite-manifest-0.2.0-beta.31.json",
+    "url": "https://github.com/oHminod/rp-bot-downloads/releases/download/v0.2.0-beta.31/rp-bot-suite-manifest-0.2.0-beta.31.json",
     "sizeBytes": 6773,
-    "sha256": "614cabd7e83e13c84c58f4b16e3f0877118cdd8ebde7f350d69de91e36f9f396",
+    "sha256": "8e1c9995037aceb01070eac124542dfd8ad9a07cd95b1b67367df4b5ef8de60f",
     "signature": {
       "status": "unsigned-mvp",
       "reason": "Prerelease MVP non signée : confirmation explicite requise avant installation."
